@@ -1,0 +1,6 @@
+Sources PASS files=59 checks=55 binary=34c730d7adee454ee82218922c1051db1b8c602f88b99875afd57096790ebc8e
+Workshop Replay PASS rows=26 actors=2 lives=2 accepted=3 deferred=0
+Offline replay PASS logs=51 rows=950
+Negative control PASS type=inventory firstDivergence=13
+Negative control PASS type=duplicate firstDivergence=14
+Negative control PASS type=missing firstDivergence=13

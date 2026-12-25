@@ -1,0 +1,56 @@
+[CA Lighting] original probes=416 cells=2403 Windows GI weight=0.00
+[CA FishNet] UDP client started address=127.0.0.1:59827
+[CA Character Contact] original map with character AO and contact shadows
+[CA Echo] Fresnel ready
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Remote] model=CH_M002 side=1
+[CA Rewind] fired cover tick=109 view=258.53
+[CA Demo] shot=1 outcome=Wall live=False rewind=True age=109.1 hp=100 liveOnly=False historyHit=False part=0
+[CA Rewind] aimed at rendered pose ticks=332/334 blend=41475
+[CA Demo] shot=2 outcome=Hit live=False rewind=True age=116.1 hp=72 liveOnly=False historyHit=True part=2
+[CA Demo] shot=3 outcome=Wall live=False rewind=False age=708.4 hp=72 liveOnly=False historyHit=False part=0
+[CA Demo] live controls
+[CA Compare] guided tour started
+[CA Demo] tour step=0 page=4 time=0.00
+[CA Stage] solid=True past=(-0.08, 0.02, 18.45) now=(-1.42, 0.02, 18.45) tick=333.27/339
+[CA Weak] socket simulation active oneWayMs=0 lossPercent=0
+[CA Compare] F9 predict=True buffer=Adaptive rewind=False smooth=True
+[CA Demo] tour step=1 page=4 time=8.00
+[CA Compare] F9 predict=True buffer=Adaptive rewind=True smooth=True
+[CA Demo] tour step=2 page=4 time=12.50
+[CA Compare] F8 predict=True buffer=Raw rewind=True smooth=True
+[CA Demo] tour step=3 page=3 time=20.02
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=0
+[CA Compare] F8 predict=True buffer=Fixed rewind=True smooth=True
+[CA Demo] tour step=4 page=3 time=25.00
+[CA Compare] F8 predict=True buffer=Adaptive rewind=True smooth=True
+[CA Demo] tour step=5 page=3 time=30.02
+[CA Compare] F7 predict=False buffer=Adaptive rewind=True smooth=True
+[CA Demo] tour step=6 page=2 time=36.00
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=2
+[CA Compare] motor response prediction=False elapsedMs=316.3
+[CA Compare] F7 predict=True buffer=Adaptive rewind=True smooth=True
+[CA Demo] tour step=7 page=2 time=43.00
+[CA Compare] motor response prediction=True elapsedMs=0.0
+[CA Compare] F10 predict=True buffer=Adaptive rewind=True smooth=False
+[CA Compare] F11 predict=True buffer=Adaptive rewind=True smooth=False
+[CA Demo] tour step=8 page=2 time=50.00
+[CA Compare] correction smooth=False logical=0.550 visualRemaining=0.000 instantJump=0.550 residual=0.000
+[CA Weak] socket simulation active oneWayMs=0 lossPercent=0
+[CA Compare] decay smooth=False elapsedMs=316.7 finalOffset=0.0000
+[CA Compare] F10 predict=True buffer=Adaptive rewind=True smooth=True
+[CA Compare] F11 predict=True buffer=Adaptive rewind=True smooth=True
+[CA Demo] tour step=9 page=2 time=57.00
+[CA Compare] correction smooth=True logical=0.550 visualRemaining=0.550 instantJump=0.000 residual=0.000
+[CA Compare] decay smooth=True elapsedMs=316.3 finalOffset=0.0000
+[CA Demo] cut 3s
+[CA Demo] tour step=10 page=2 time=64.00
+[CA Demo] first fresh pose after cut=67ms dropped=74/93
+[CA Compare] rawFrames=294 fixedBlends=195 adaptiveBlends=354 jitterMax=34.0 delayMax=3.32 tests=2 cameraResidual=0.0000
+[CA Demo] tour step=11 page=4 time=73.00
+[CA Compare] F9 predict=True buffer=Adaptive rewind=False smooth=True
+[CA Capture] frames=2303 targetHz=30 missed=7 backpressure=0 peak=4/5 copyMeanUs=489.4
+[CA Demo] shot=4 outcome=Wall live=False rewind=False age=127.4 hp=72 liveOnly=True historyHit=False part=0
+[CA Compare] serverLiveOnly=True historyValid=True result=2
+[CA Stage] frames=3162 snapshotGap=0.923 outageShift=2.333 residual=0.000
+[CA Demo] tour complete shots=4 peak=2.333 recoveryMs=67 compare=True

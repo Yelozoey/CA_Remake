@@ -1,0 +1,80 @@
+[CA Lighting] original probes=416 cells=2403 Windows GI weight=0.00
+[CA Weak] simulator oneWayMs=40 lossPercent=2.00 layer=socket
+[CA Timing] clock frequency=10000000 poseDelayTicks=2.00 mode=Adaptive
+[CA Workshop] targetHz=120 vsync=1 buffer=Adaptive
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=2
+[CA FishNet] UDP client started address=127.0.0.1:60152
+[CA Character Contact] original map with character AO and contact shadows
+[CA Stress] motion=TakeIn item=403061 fromAuthority=True frame=35
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Remote] model=CH_M002 side=1
+[CA Workshop] 0,begin,205,0,11,30,60,100,0,0.0,1,0,250,0.000,0.000,0.000,0,0,0,0
+[CA Workshop] 1550,select_request,292,0,11,30,60,100,0,0.0,1,0,296,0.000,0.000,0.000,0,0,0,0
+[CA Workshop] 1567,local_draw,293,0,11,30,60,100,0,0.0,2,1,296,0.000,0.000,0.000,0,0,0,0
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=293
+[CA Workshop] 1701,select_ack,301,0,12,10,30,100,0,0.0,2,1,300,0.000,0.000,0.000,0,0,0,1
+[CA Workshop] 3967,select_request,437,0,12,10,30,100,0,0.0,2,1,368,0.000,0.000,0.000,0,0,0,1
+[CA Workshop] 3983,local_draw,438,0,12,10,30,100,0,0.0,2,2,368,0.000,0.000,0.000,0,0,0,1
+[CA Stress] motion=TakeIn item=403061 fromAuthority=False frame=438
+[CA Workshop] 4117,select_ack,446,0,11,30,60,100,0,0.0,2,2,372,0.000,0.000,0.000,0,0,0,2
+[CA Workshop] 6416,select_request,584,0,11,30,60,100,0,0.0,2,2,442,0.000,0.000,0.000,0,0,0,2
+[CA Workshop] 6433,local_draw,585,0,11,30,60,100,0,0.0,2,3,442,0.000,0.000,0.000,0,0,0,2
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=585
+[CA Workshop] 6549,select_ack,592,0,12,10,30,100,0,0.0,2,3,444,0.000,0.000,0.000,0,0,0,3
+[CA Workshop] 8616,select_request,716,0,12,10,30,100,0,0.0,2,3,508,0.000,0.000,0.000,0,0,0,3
+[CA Workshop] 8632,local_draw,717,0,12,10,30,100,0,0.0,2,4,508,0.000,0.000,0.000,0,0,0,3
+[CA Stress] motion=TakeIn item=403061 fromAuthority=False frame=717
+[CA Workshop] 8749,select_ack,724,0,11,30,60,100,0,0.0,2,4,512,0.000,0.000,0.000,0,0,0,4
+[CA Workshop] 11517,move,886,0,11,30,60,100,6,0.0,2,4,594,-1.167,-0.937,0.000,0,0,0,4
+[CA Workshop] 19101,press,1335,0,11,30,60,100,0,0.0,2,4,824,0.000,0.000,0.000,0,0,0,4
+[CA Timing] view target=1 earlier=822 later=824 blend=5929 clock=7614927976651 mode=Adaptive delay=1.66 jitter=1.2 rtt=100
+[CA Timing] preview shot=1 clock=7614928147835
+[CA Workshop] 19117,local_fire,1336,1,11,30,60,100,0,0.0,2,4,824,0.000,0.000,0.000,1,0,0,4
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=1336
+[CA Workshop] 19117,submit,1336,1,11,30,60,100,24,0.0,2,4,824,0.000,0.000,0.000,1,0,0,4
+[CA Timing] submit shot=1 clock=7614928158896
+[CA Delivery] applied request=1 revision=27 path=reliable serial=1 ammo=29/60
+[CA Workshop] 19367,receipt,1350,1,11,29,60,72,0,250.0,2,4,830,0.000,0.000,0.000,1,0,0,4
+[CA Workshop] 23600,press,1601,0,11,29,60,72,0,0.0,2,4,958,0.000,0.000,0.000,1,0,0,4
+[CA Timing] view target=1 earlier=956 later=958 blend=11346 clock=7614972804734 mode=Adaptive delay=2.01 jitter=10.7 rtt=100
+[CA Timing] preview shot=2 clock=7614972967056
+[CA Workshop] 23617,local_fire,1602,2,11,29,60,72,0,0.0,2,4,958,0.000,0.000,0.000,2,0,0,4
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=1602
+[CA Workshop] 23617,submit,1602,2,11,29,60,72,24,0.0,2,4,958,0.000,0.000,0.000,2,0,0,4
+[CA Timing] submit shot=2 clock=7614972970682
+[CA Delivery] applied request=2 revision=33 path=reliable serial=2 ammo=28/60
+[CA Workshop] 23817,receipt,1614,2,11,28,60,44,0,199.8,2,4,964,0.000,0.000,0.000,2,0,0,4
+[CA Workshop] 26217,press,1758,0,11,28,60,44,0,0.0,2,4,1036,0.000,0.000,0.000,2,0,0,4
+[CA Timing] view target=1 earlier=1034 later=1036 blend=47331 clock=7614998970325 mode=Adaptive delay=1.54 jitter=0.5 rtt=100
+[CA Timing] preview shot=3 clock=7614999138470
+[CA Workshop] 26233,local_fire,1759,3,11,28,60,44,0,0.0,2,4,1036,0.000,0.000,0.000,3,0,0,4
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=1759
+[CA Workshop] 26250,submit,1760,3,11,28,60,44,24,0.0,2,4,1038,0.000,0.000,0.000,3,0,0,4
+[CA Timing] submit shot=3 clock=7614999306627
+[CA Delivery] applied request=3 revision=36 path=reliable serial=3 ammo=27/60
+[CA Workshop] 26450,receipt,1772,3,11,27,60,16,0,216.4,2,4,1042,0.000,0.000,0.000,3,0,0,4
+[CA Workshop] 28416,reload_request,1890,0,11,27,60,16,0,0.0,2,4,1102,0.000,0.000,0.000,3,0,0,4
+[CA Workshop] 28567,reload_motion,1899,0,11,27,60,16,0,0.0,2,4,1106,0.000,0.000,0.000,3,0,1,4
+[CA Stress] motion=Reload item=403061 fromAuthority=True frame=1899
+[CA Workshop] 28567,reload_begin,1899,0,11,27,60,16,0,0.0,2,4,1106,0.000,0.000,0.000,3,0,1,4
+[CA Workshop] 29900,select_request,1978,0,11,27,60,16,0,0.0,2,4,1146,0.000,0.000,0.000,3,0,1,4
+[CA Workshop] 29917,local_draw,1979,0,11,27,60,16,0,0.0,2,5,1146,0.000,0.000,0.000,3,0,1,4
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=1979
+[CA Workshop] 30050,select_ack,1987,0,12,10,30,16,0,0.0,2,5,1150,0.000,0.000,0.000,3,0,1,5
+[CA Workshop] 30050,reload_cancel,1987,0,12,10,30,16,0,0.0,2,5,1150,0.000,0.000,0.000,3,0,1,5
+[CA Workshop] 31316,select_request,2063,0,12,10,30,16,0,0.0,2,5,1188,0.000,0.000,0.000,3,0,1,5
+[CA Workshop] 31333,local_draw,2064,0,12,10,30,16,0,0.0,2,6,1188,0.000,0.000,0.000,3,0,1,5
+[CA Stress] motion=TakeIn item=403061 fromAuthority=False frame=2064
+[CA Workshop] 31449,select_ack,2071,0,11,27,60,16,0,0.0,2,6,1192,0.000,0.000,0.000,3,0,1,6
+[CA Workshop] 33700,reload_request,2206,0,11,27,60,16,0,0.0,2,6,1260,0.000,0.000,0.000,3,0,1,6
+[CA Workshop] 33851,reload_motion,2215,0,11,27,60,16,0,0.0,2,6,1264,0.000,0.000,0.000,3,0,2,6
+[CA Stress] motion=Reload item=403061 fromAuthority=True frame=2215
+[CA Workshop] 33851,reload_begin,2215,0,11,27,60,16,0,0.0,2,6,1264,0.000,0.000,0.000,3,0,2,6
+[CA Workshop] 34000,reload_request,2224,0,11,27,60,16,0,0.0,2,6,1270,0.000,0.000,0.000,3,0,2,6
+[CA Workshop] 34250,reload_request,2239,0,11,27,60,16,0,0.0,2,6,1278,0.000,0.000,0.000,3,0,2,6
+[CA Workshop] 34567,reload_request,2258,0,11,27,60,16,0,0.0,2,6,1286,0.000,0.000,0.000,3,0,2,6
+[CA Workshop] 37084,reload_finish,2409,0,11,30,57,16,0,0.0,2,6,1362,0.000,0.000,0.000,3,0,2,6
+[CA Workshop] 43001,pass,2763,0,11,30,57,16,0,0.0,2,6,1540,0.000,0.000,0.000,3,0,2,6
+[CA Workshop] client=True network=True combat=True built=2 binds=6 inputs=24 motion=6 action=24 range=3.27 poseGap=0.72 shots=3 hits=3 ammo=30/57
+[CA Capture] frames=1287 targetHz=30 missed=3 backpressure=0 peak=4/5 copyMeanUs=526.9
+[CA Workshop] tour complete pass=True

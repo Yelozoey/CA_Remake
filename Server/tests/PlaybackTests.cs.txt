@@ -1,0 +1,43 @@
+public static class PlaybackTests
+{
+    public static string Run() {
+        string report = "";
+        int fixedFrames=0, adaptiveFrames=0;
+        foreach (var mode in new[]{BufferMode.Raw, BufferMode.Fixed, BufferMode.Adaptive}) {
+            var clock = new PoseClock();
+            const double dt = 1.0/30;
+            int received = 0, held = 0, count = 0;
+            double last = 0, peak = 0, sum = 0, maxStep = 0;
+            double[] ms = {10,65,32,59,14,54,11,58,42,45,14,60};
+            for (int i=0; i<2400; i++) {
+                double now = i / 120.0;
+                while (received<300) {
+                    double jitter = received<180 ? ms[received%ms.Length] : 40;
+                    if (received * dt * 2 + jitter / 1000 > now) break;
+                    uint tick = (uint)(100+2*received++);
+                    clock.Receive(tick,now,dt,received==1);
+                }
+                if (received==0) continue;
+                double time = clock.Sample(mode,now,dt,last);
+                if (time < last || time > 98+2*received || clock.DelayTicks<PoseClock.BaseDelay-PoseClock.MaxFrameCredit || clock.DelayTicks>3.5)
+                    throw new Exception("Unsafe sample");
+                if(i>=240 && i<1440) {
+                    if (time == last) held++;
+                    maxStep=Math.Max(maxStep,time-last);
+                    peak=Math.Max(peak,clock.DelayTicks);
+                    sum+=(now-(time-100)*dt)*1000;
+                    count++;
+                }
+                last = Math.Max(100,time);
+            }
+            if(Math.Abs(clock.DelayTicks - 1.75) > .05 || peak<2.5) throw new Exception("Adaptation failed");
+            if(mode==BufferMode.Fixed) fixedFrames = held;
+            if(mode==BufferMode.Adaptive) adaptiveFrames = held;
+            report += FormattableString.Invariant($"{mode}: repeatedFrames={held}/{count} maxStepTicks={maxStep:F3} meanAgeMs={sum/count:F1} peakAdaptiveTargetTicks={peak:F2} finalTargetTicks={clock.DelayTicks:F2}\n");
+            clock.Receive(900,30,dt,true);
+            if(clock.DelayTicks != 2 || clock.JitterMs != 0) throw new Exception("Stale buffer after discontinuity");
+        }
+        if(adaptiveFrames >= fixedFrames) throw new Exception("Expected fewer stalls");
+        return report;
+    }
+}

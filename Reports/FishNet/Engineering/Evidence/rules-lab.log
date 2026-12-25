@@ -1,0 +1,38 @@
+01  规则与边界
+PASS first draw and exact boundaries
+PASS bounded input buffer never shortens the interval
+PASS reliable selection invalidates old commands including A-B-A
+PASS reload transfers once and never duplicates
+PASS partial stock, empty and exhausted reserve
+PASS switch interrupts reload and preserves stock
+PASS death and new life cannot inherit old input
+PASS selection cannot advance a pending cooldown
+PASS tick and sequence wrap
+PASS feedback credits, loss and cumulative receipts
+PASS marker lifetime across frame sampling and prediction
+PASS rewind scope, interpolation and 200 ms limit
+PASS stable 30/60/120 Hz display phase and stalled frame recovery
+PASS render monotonicity with delay, loss, repeated and stalled frames
+PASS 100 deterministic matches, ammunition and cadence invariants
+Core PASS tests=15
+
+02  同一条抖动轨迹
+Raw: repeatedFrames=1051/1200 maxStepTicks=2.000 meanAgeMs=72.2 peakAdaptiveTargetTicks=3.50 finalTargetTicks=1.75
+Fixed: repeatedFrames=322/1200 maxStepTicks=1.750 meanAgeMs=103.0 peakAdaptiveTargetTicks=3.50 finalTargetTicks=1.75
+Adaptive: repeatedFrames=0/1200 maxStepTicks=0.284 meanAgeMs=147.6 peakAdaptiveTargetTicks=3.50 finalTargetTicks=1.75
+
+03  服务端实际记录
+Offline replay PASS logs=51 rows=950
+actor   tick  operation    slot  version   phase       ready     ammo   accepted
+    0    831  offer          11        4   Cycling       835    29/60        1
+    0    965  offer          11        4   Cycling       969    28/60        2
+    0   1044  offer          11        4   Cycling      1048    27/60        3
+    0   1108  reload         11        4   Reloading    1205    27/60        3
+    0   1152  cancel         12        5   Drawing      1157    10/30        3
+    0   1266  reload         11        6   Reloading    1363    27/60        3
+    0   1363  transfer       11        6   Ready        1363    30/57        3
+
+04  在内存副本里注入三种错误
+Negative control PASS type=inventory firstDivergence=13
+Negative control PASS type=duplicate firstDivergence=14
+Negative control PASS type=missing firstDivergence=13

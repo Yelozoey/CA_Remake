@@ -1,0 +1,208 @@
+actor:
+[CA Lighting] original probes=416 cells=2403 Windows GI weight=0.00
+[CA Weak] simulator oneWayMs=75 lossPercent=3.00 layer=socket
+[CA Weak] socket simulation active oneWayMs=75 lossPercent=3
+[CA FishNet] UDP client started address=127.0.0.1:55339
+[CA Character Contact] original map with character AO and contact shadows
+[CA Stress] motion=TakeIn item=403061 fromAuthority=True frame=50
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Remote] model=CH_M002 side=1
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=179
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=186
+[CA Delivery] applied request=1 revision=3 path=reliable serial=1 ammo=29/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=198
+[CA Delivery] applied request=2 revision=4 path=reliable serial=2 ammo=28/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=206
+[CA Delivery] applied request=3 revision=6 path=early serial=3 ammo=27/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=218
+[CA Delivery] applied request=4 revision=7 path=early serial=4 ammo=26/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=226
+[CA Delivery] applied request=5 revision=8 path=early serial=5 ammo=25/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=237
+[CA Delivery] applied request=6 revision=9 path=reliable serial=6 ammo=24/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=245
+[CA Delivery] applied request=7 revision=10 path=reliable serial=7 ammo=23/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=256
+[CA Delivery] applied request=8 revision=11 path=reliable serial=8 ammo=22/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=264
+[CA Delivery] applied request=9 revision=13 path=early serial=9 ammo=21/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=275
+[CA Delivery] applied request=10 revision=14 path=early serial=10 ammo=20/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=283
+[CA Delivery] applied request=11 revision=15 path=reliable serial=11 ammo=19/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=294
+[CA Delivery] applied request=12 revision=16 path=early serial=12 ammo=18/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=302
+[CA Delivery] applied request=13 revision=17 path=reliable serial=13 ammo=17/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=313
+[CA Delivery] applied request=14 revision=18 path=reliable serial=14 ammo=16/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=322
+[CA Delivery] applied request=15 revision=20 path=reliable serial=15 ammo=15/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=331
+[CA Delivery] applied request=16 revision=21 path=reliable serial=16 ammo=14/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=341
+[CA Delivery] applied request=17 revision=22 path=reliable serial=17 ammo=13/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=349
+[CA Delivery] applied request=18 revision=23 path=reliable serial=18 ammo=12/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=359
+[CA Delivery] applied request=19 revision=24 path=reliable serial=19 ammo=11/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=367
+[CA Delivery] applied request=20 revision=25 path=reliable serial=20 ammo=10/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=377
+[CA Delivery] applied request=21 revision=26 path=reliable serial=21 ammo=9/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=385
+[CA Delivery] applied request=22 revision=28 path=early serial=22 ammo=8/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=395
+[CA Delivery] applied request=23 revision=29 path=early serial=23 ammo=7/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=403
+[CA Delivery] applied request=24 revision=30 path=early serial=24 ammo=6/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=413
+[CA Delivery] applied request=25 revision=31 path=early serial=25 ammo=5/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=421
+[CA Delivery] applied request=26 revision=32 path=early serial=26 ammo=4/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=431
+[CA Delivery] applied request=27 revision=33 path=reliable serial=27 ammo=3/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=439
+[CA Delivery] applied request=28 revision=34 path=reliable serial=28 ammo=2/60
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=449
+[CA Delivery] applied request=29 revision=36 path=early serial=29 ammo=1/60
+[CA Delivery] applied request=30 revision=37 path=early serial=30 ammo=0/60
+[CA Stress] held AK accepted=30 localFire=30 extraLocalFire=0 ackFire=0 ammo=0/60 targetHp=100
+[CA Stress] motion=Reload item=403061 fromAuthority=True frame=505
+[CA Stress] repeated R starts one reload, ammo=30/30
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=700
+[CA Stress] motion=TakeIn item=403061 fromAuthority=False frame=701
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=702
+[CA Stress] motion=TakeIn item=403061 fromAuthority=False frame=703
+[CA Stress] rapid=2,1,2,1 localDraws=4 replayDraws=0 final=AK47 ammo=30/30
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=735
+[CA Delivery] applied request=31 revision=49 path=early serial=31 ammo=29/30
+[CA Stress] motion=Fire item=403061 fromAuthority=False frame=767
+[CA Delivery] applied request=32 revision=50 path=reliable serial=32 ammo=28/30
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=801
+[CA Stress] motion=Fire item=105021 fromAuthority=False frame=830
+[CA Delivery] applied request=33 revision=53 path=reliable serial=33 ammo=9/30
+[CA Stress] motion=Reload item=105021 fromAuthority=True frame=860
+[CA Stress] motion=TakeIn item=403061 fromAuthority=False frame=861
+[CA Stress] motion=TakeIn item=105021 fromAuthority=False frame=873
+[CA Delivery] shots early=14 reliable=19 duplicates=40 stale=2
+[CA Stress] localFire=33 accepted=33 localDraw=7 ackFire=0 ackDraw=0 reloadStarts=2 cancelled=1
+[CA Stress] stress PASS wall=30 AKhits=2 G17hits=1 targetHp=26 AK47=28/30 G17=9/30
+server:
+[CA Weak] simulator oneWayMs=75 lossPercent=3.00 layer=socket
+[CA Weak] socket simulation active oneWayMs=75 lossPercent=3
+[CA FishNet] server UDP ready address=127.0.0.1:55339 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Combat] covered fixture wall=5.80 target=6.22 yaw=290
+[CA History] request=1 decision=Expired ageMs=266.3 queueTicks=3 tick=240
+[CA Combat] server shot=1 slot=11 result=Wall ammo=29/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(16.41, 0.02, 11.99) body=6.19 map=5.80
+[CA Combat] exposed fixture target=1.68 yaw=0 pitch=-11.3
+[CA History] request=2 decision=Missing ageMs=NaN queueTicks=3 tick=244
+[CA Combat] server shot=2 slot=11 result=Wall ammo=28/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=3 decision=Expired ageMs=202.5 queueTicks=3 tick=250
+[CA Combat] server shot=3 slot=11 result=Wall ammo=27/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=4 decision=Expired ageMs=266.7 queueTicks=3 tick=254
+[CA Combat] server shot=4 slot=11 result=Wall ammo=26/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=5 decision=Expired ageMs=267.7 queueTicks=3 tick=260
+[CA Combat] server shot=5 slot=11 result=Wall ammo=25/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=6 decision=Expired ageMs=252.8 queueTicks=3 tick=264
+[CA Combat] server shot=6 slot=11 result=Wall ammo=24/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=7 decision=Expired ageMs=254.5 queueTicks=3 tick=269
+[CA Combat] server shot=7 slot=11 result=Wall ammo=23/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=8 decision=Expired ageMs=267.9 queueTicks=3 tick=273
+[CA Combat] server shot=8 slot=11 result=Wall ammo=22/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=9 decision=Expired ageMs=269.4 queueTicks=3 tick=279
+[CA Combat] server shot=9 slot=11 result=Wall ammo=21/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=10 decision=Expired ageMs=256.2 queueTicks=3 tick=283
+[CA Combat] server shot=10 slot=11 result=Wall ammo=20/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=11 decision=Expired ageMs=261.3 queueTicks=3 tick=288
+[CA Combat] server shot=11 slot=11 result=Wall ammo=19/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=12 decision=Expired ageMs=268.5 queueTicks=3 tick=292
+[CA Combat] server shot=12 slot=11 result=Wall ammo=18/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=13 decision=Expired ageMs=259.3 queueTicks=3 tick=298
+[CA Combat] server shot=13 slot=11 result=Wall ammo=17/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=14 decision=Expired ageMs=259.6 queueTicks=3 tick=302
+[CA Combat] server shot=14 slot=11 result=Wall ammo=16/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=15 decision=Expired ageMs=267.8 queueTicks=3 tick=307
+[CA Combat] server shot=15 slot=11 result=Wall ammo=15/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=16 decision=Expired ageMs=259.2 queueTicks=3 tick=312
+[CA Combat] server shot=16 slot=11 result=Wall ammo=14/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=17 decision=Expired ageMs=362.3 queueTicks=0 tick=316
+[CA Combat] server shot=17 slot=11 result=Wall ammo=13/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=18 decision=Expired ageMs=270.3 queueTicks=2 tick=321
+[CA Combat] server shot=18 slot=11 result=Wall ammo=12/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=19 decision=Expired ageMs=306.0 queueTicks=3 tick=325
+[CA Combat] server shot=19 slot=11 result=Wall ammo=11/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=20 decision=Expired ageMs=300.3 queueTicks=3 tick=330
+[CA Combat] server shot=20 slot=11 result=Wall ammo=10/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=21 decision=Expired ageMs=298.9 queueTicks=2 tick=334
+[CA Combat] server shot=21 slot=11 result=Wall ammo=9/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=22 decision=Expired ageMs=296.5 queueTicks=3 tick=339
+[CA Combat] server shot=22 slot=11 result=Wall ammo=8/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=23 decision=Expired ageMs=276.3 queueTicks=3 tick=343
+[CA Combat] server shot=23 slot=11 result=Wall ammo=7/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=24 decision=Expired ageMs=273.1 queueTicks=2 tick=348
+[CA Combat] server shot=24 slot=11 result=Wall ammo=6/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=25 decision=Expired ageMs=252.1 queueTicks=3 tick=352
+[CA Combat] server shot=25 slot=11 result=Wall ammo=5/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=26 decision=Expired ageMs=256.9 queueTicks=3 tick=357
+[CA Combat] server shot=26 slot=11 result=Wall ammo=4/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=27 decision=Expired ageMs=263.3 queueTicks=2 tick=361
+[CA Combat] server shot=27 slot=11 result=Wall ammo=3/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=28 decision=Expired ageMs=245.5 queueTicks=3 tick=366
+[CA Combat] server shot=28 slot=11 result=Wall ammo=2/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=29 decision=Expired ageMs=253.5 queueTicks=3 tick=370
+[CA Combat] server shot=29 slot=11 result=Wall ammo=1/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=30 decision=Expired ageMs=259.9 queueTicks=2 tick=375
+[CA Combat] server shot=30 slot=11 result=Wall ammo=0/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=-1.00 map=5.80
+[CA History] request=31 decision=Expired ageMs=269.3 queueTicks=2 tick=518
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Combat] server shot=31 slot=11 result=Hit ammo=29/30 targetHp=73
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=1.92 map=5.05
+[CA History] request=32 decision=Expired ageMs=267.8 queueTicks=3 tick=535
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Combat] server shot=32 slot=11 result=Hit ammo=28/30 targetHp=46
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=1.91 map=5.05
+[CA History] request=33 decision=Expired ageMs=292.5 queueTicks=3 tick=566
+[CA Regions] part=5 base=20 multiplier=1.05 damage=20 hp=26 rewind=False
+[CA Combat] server shot=33 slot=12 result=Hit ammo=9/30 targetHp=26
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=1.93 map=5.05
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Weak] simulator oneWayMs=75 lossPercent=3.00 layer=socket
+[CA Weak] socket simulation active oneWayMs=75 lossPercent=3
+[CA FishNet] UDP client started address=127.0.0.1:55339
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)

@@ -1,0 +1,25 @@
+actor:
+[CA Weak] simulator oneWayMs=40 lossPercent=2.00 layer=socket
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=2
+[CA FishNet] UDP client started address=127.0.0.1:51147
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA FishNet] movement probe saw both network actors
+[CA FishNet] injected local prediction error metres=1.25
+[CA FishNet] owner correction PASS applied=1.250 residual=0.000 recoveryMs=16.7 rttMs=100
+observer:
+[CA Weak] simulator oneWayMs=40 lossPercent=2.00 layer=socket
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=2
+[CA FishNet] UDP client started address=127.0.0.1:51147
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA FishNet] remote interpolation PASS travel=6.988 frames=240 holdCount=0 longestGapMs=16.7 longestFrameMs=8.6
+server:
+[CA Weak] simulator oneWayMs=40 lossPercent=2.00 layer=socket
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=2
+[CA FishNet] server UDP ready address=127.0.0.1:51147 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Round] lobby reset

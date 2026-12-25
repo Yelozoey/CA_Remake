@@ -1,0 +1,39 @@
+actor:
+[CA Lighting] original probes=416 cells=2403 Windows GI weight=0.00
+[CA FishNet] UDP client started address=127.0.0.1:55375
+[CA Character Contact] original map with character AO and contact shadows
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Remote] model=CH_M002 side=1
+[CA Rewind] fired cover tick=90 view=222.47
+[CA Rewind] aimed at rendered pose ticks=258/260 blend=28993
+[CA FishNet] rewind shooter PASS static cover moving view and expired view
+observer:
+[CA FishNet] UDP client started address=127.0.0.1:55375
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA FishNet] rewind target PASS finalHp=72
+server:
+[CA FishNet] server UDP ready address=127.0.0.1:55375 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA Anatomy] PASS model=CH_M003(Clone) capsules=9 boxes=2 poses=3 rays=198 maxError=0.000005m
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA Anatomy] PASS model=CH_M002(Clone) capsules=9 boxes=2 poses=3 rays=198 maxError=0.000005m
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Combat] covered fixture wall=5.80 target=6.25 yaw=290
+[CA Rewind] received shot marker sequence=1 tick=226 view=222.47
+[CA Rewind] shot=1 rewound=True result=Wall liveWouldHit=False viewAgeMs=102.4 queueTicks=3 targetHp=100 inputTick=90 shooterStep=0.000 eyeLift=0.000 tickAgeMs=117.6 serverTimeKnown=True
+[CA Combat] server shot=1 slot=11 result=Wall ammo=29/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(16.41, 0.02, 11.99) body=6.18 map=5.80
+[CA Combat] exposed fixture target=1.67 yaw=30 pitch=-11.3
+[CA Rewind] received shot marker sequence=2 tick=263 view=258.88
+[CA Regions] part=2 base=26 multiplier=1.10 damage=28 hp=72 rewind=True
+[CA Rewind] shot=2 rewound=True result=Hit liveWouldHit=False viewAgeMs=112.0 queueTicks=2 targetHp=72 inputTick=126 shooterStep=0.117 eyeLift=0.175 tickAgeMs=137.2 serverTimeKnown=True
+[CA Combat] server shot=2 slot=11 result=Hit ammo=28/60 targetHp=72
+[CA Combat] shot ray origin=(22.47, 1.04, 9.78) target=(21.95, 0.02, 12.62) body=-1.00 map=8.21
+[CA Rewind] received shot marker sequence=3 tick=277 view=258.88
+[CA Rewind] shot=3 rewound=False result=Wall liveWouldHit=False viewAgeMs=578.5 queueTicks=2 targetHp=72 inputTick=140 shooterStep=0.000 eyeLift=0.000 tickAgeMs=603.8 serverTimeKnown=True
+[CA Combat] server shot=3 slot=11 result=Wall ammo=27/60 targetHp=72
+[CA Combat] shot ray origin=(22.58, 1.56, 9.75) target=(21.50, 0.35, 13.92) body=-1.00 map=7.75
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Round] lobby reset

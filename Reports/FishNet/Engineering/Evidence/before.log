@@ -1,0 +1,25 @@
+[CA Bench] roundtrip PASS records=2121
+[CA Bench] codec idle=31 move=31 analog=31 action=33
+[CA Bench] GC.Alloc valid=True unit=TimeNanoseconds sampleCount=1 value=100
+[CA Bench] view n=120 instances=120 meshes=120 allocValid=1 allocEvents=18360 eventsP50=152 usP50=617.70 usP95=1618.60
+[CA Bench] wire ticks=180 seconds=6.000 travel=3.500 txBytes=13888 rxBytes=11118
+[CA Bench] roundtrip PASS records=2121
+[CA Bench] codec idle=31 move=31 analog=31 action=33
+[CA Bench] GC.Alloc valid=True unit=TimeNanoseconds sampleCount=1 value=100
+[CA Bench] view n=120 instances=120 meshes=120 allocValid=1 allocEvents=18360 eventsP50=152 usP50=749.10 usP95=1526.20
+[CA Bench] wire ticks=180 seconds=5.999 travel=3.500 txBytes=13892 rxBytes=11181
+[CA Bench] roundtrip PASS records=2121
+[CA Bench] codec idle=31 move=31 analog=31 action=33
+[CA Bench] GC.Alloc valid=True unit=TimeNanoseconds sampleCount=1 value=100
+[CA Bench] view n=120 instances=120 meshes=120 allocValid=1 allocEvents=18360 eventsP50=152 usP50=441.90 usP95=765.10
+[CA Bench] wire ticks=180 seconds=6.017 travel=3.500 txBytes=13874 rxBytes=11187
+[CA Bench] roundtrip PASS records=2121
+[CA Bench] codec idle=31 move=31 analog=31 action=33
+[CA Bench] GC.Alloc valid=True unit=TimeNanoseconds sampleCount=1 value=100
+[CA Bench] view n=120 instances=120 meshes=120 allocValid=1 allocEvents=18360 eventsP50=152 usP50=504.30 usP95=874.00
+[CA Bench] wire ticks=180 seconds=5.984 travel=3.500 txBytes=13893 rxBytes=11089
+[CA Bench] roundtrip PASS records=2121
+[CA Bench] codec idle=31 move=31 analog=31 action=33
+[CA Bench] GC.Alloc valid=True unit=TimeNanoseconds sampleCount=1 value=200
+[CA Bench] view n=120 instances=120 meshes=120 allocValid=1 allocEvents=18360 eventsP50=152 usP50=523.90 usP95=1536.90
+[CA Bench] wire ticks=180 seconds=5.984 travel=3.500 txBytes=13888 rxBytes=11112

@@ -1,0 +1,27 @@
+actor:
+[CA Lighting] original probes=416 cells=2403 Windows GI weight=0.00
+[CA FishNet] UDP client started address=127.0.0.1:56963
+[CA Character Contact] original map with character AO and contact shadows
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Remote] model=CH_M002 side=1
+[CA Remote] original motion=Walk_Front_L group=walk
+[CA Remote] original motion=Run_Back_L group=run
+[CA Remote] original motion=CrouchWalk_Front_L group=crouch
+[CA Character Contact] frame: AO pixels=3323 shadow pixels=4998
+[CA Remote] original motion=JumpUp_L group=jump
+[CA Remote] original motion=Idle_S group=pistol
+[CA FishNet] remote visuals PASS walk run crouch jump pistol
+observer:
+[CA FishNet] UDP client started address=127.0.0.1:56963
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA FishNet] remote driver PASS walk run crouch jump inputs
+server:
+[CA FishNet] server UDP ready address=127.0.0.1:56963 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Combat] exposed fixture target=1.68 yaw=30 pitch=-11.3
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Round] lobby reset

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <StartupObject>AuthorityFishNet.Lab</StartupObject>
+    <DefineConstants>$(DefineConstants);BLOODSTRIKE_REPLAY</DefineConstants>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <CorePath>../../../Assets/AuthorityFishNet</CorePath>
+    <SuitePath>../BloodstrikeRules</SuitePath>
+    <RecordPath>../../../Reports/FishNet/Engineering/Evidence</RecordPath>
+    <ClockTest>../PlaybackTests.cs.txt</ClockTest>
+  </PropertyGroup>
+  <PropertyGroup Condition="Exists('Runtime/BattleLoadout.cs')">
+    <CorePath>Runtime</CorePath>
+    <SuitePath>Tests</SuitePath>
+    <ClockTest>Tests/PlaybackTests.cs</ClockTest>
+    <RecordPath>Examples</RecordPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System" />
+    <Using Include="AuthorityFishNet" />
+    <Compile Include="Lab.cs;$(ClockTest);$(SuitePath)/Program.cs;$(SuitePath)/Replay.cs" />
+    <Compile Include="$(CorePath)/BattleLoadout.cs;$(CorePath)/BattleTrace.cs;$(CorePath)/PendingActions.cs;$(CorePath)/SnapshotWindow.cs;$(CorePath)/PoseClock.cs" />
+    <Content Include="$(RecordPath)/rules/*.log" Link="Records/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(RecordPath)/replay.csv" Link="Records/replay.csv" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(RecordPath)/workshop.rows" Link="Records/workshop.rows" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

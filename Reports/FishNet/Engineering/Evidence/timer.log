@@ -1,0 +1,19 @@
+actor:
+[CA FishNet] UDP client started address=127.0.0.1:57598
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Round] client result role=round-time team=0 winner=-1 score=0-0
+[CA FishNet] round PASS role=round-time returned-to-lobby
+observer:
+[CA FishNet] UDP client started address=127.0.0.1:57598
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA Round] client result role=round-time team=1 winner=-1 score=0-0
+[CA FishNet] round PASS role=round-time returned-to-lobby
+server:
+[CA FishNet] server UDP ready address=127.0.0.1:57598 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=3 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Round] ended reason=time winner=-1 score=0-0
+[CA Round] lobby reset

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <DefineConstants>$(DefineConstants);BLOODSTRIKE_REPLAY</DefineConstants>
+    <NuGetAudit>false</NuGetAudit>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <CorePath>../../../Assets/AuthorityFishNet</CorePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(CorePath)/BattleLoadout.cs;$(CorePath)/BattleTrace.cs;$(CorePath)/PendingActions.cs;$(CorePath)/SnapshotWindow.cs;$(CorePath)/PoseClock.cs" />
+  </ItemGroup>
+</Project>

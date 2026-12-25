@@ -1,0 +1,55 @@
+[CA Weak] simulator oneWayMs=40 lossPercent=2.00 layer=socket
+[CA Timing] clock frequency=10000000 poseDelayTicks=2.00 mode=Adaptive
+[CA Weak] socket simulation active oneWayMs=40 lossPercent=2
+[CA FishNet] server UDP ready address=127.0.0.1:60152 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA Rules/1] 0,1,30,155,spawn,1,0,0,0,None|1,11,0,Drawing,162,30,60,10,30,0,0,0,None,0,0,0
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA Rules/1] 1,1,30,209,spawn,1,0,0,0,None|1,11,0,Drawing,216,30,60,10,30,0,0,0,None,0,0,0
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Workshop] placed players=(0.00, 0.02, 14.60) (0.00, 0.02, 18.45)
+[CA Rules/1] 0,2,30,209,advance,0,0,0,0,None|1,11,0,Ready,162,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 1,2,30,216,advance,0,0,0,0,None|1,11,0,Ready,216,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,3,30,302,select,1,0,1,12,Accepted|1,12,1,Drawing,307,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,4,30,307,advance,0,0,0,0,None|1,12,1,Ready,307,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,5,30,374,select,1,0,2,11,Accepted|1,11,2,Drawing,381,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,6,30,381,advance,0,0,0,0,None|1,11,2,Ready,381,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,7,30,447,select,1,0,3,12,Accepted|1,12,3,Drawing,452,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,8,30,452,advance,0,0,0,0,None|1,12,3,Ready,452,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,9,30,514,select,1,0,4,11,Accepted|1,11,4,Drawing,521,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,10,30,521,advance,0,0,0,0,None|1,11,4,Ready,521,30,60,10,30,0,0,0,None,0,0,0
+[CA Timing] marker shot=1 tick=828 clock=7614928684613
+[CA Rules/1] 0,11,30,831,offer,1,4,1,1,Accepted|1,11,4,Cycling,835,29,60,10,30,1,1,0,Accepted,0,1,835
+[CA Timing] execute shot=1 admitTick=828 tick=831 clock=7614929715446
+[CA History] request=1 decision=Valid ageMs=194.4 queueTicks=3 tick=831
+[CA Regions] part=2 base=26 multiplier=1.10 damage=28 hp=72 rewind=True
+[CA Combat] server shot=1 slot=11 result=Hit ammo=29/60 targetHp=72
+[CA Combat] shot ray origin=(0.00, 1.54, 14.60) target=(0.00, 0.02, 18.45) body=3.65 map=10.44
+[CA Rules/1] 0,12,30,835,advance,0,0,0,0,None|1,11,4,Ready,835,29,60,10,30,1,1,0,Accepted,0,1,835
+[CA Timing] marker shot=2 tick=963 clock=7614973650594
+[CA Rules/1] 0,13,30,965,offer,1,4,2,1,Accepted|1,11,4,Cycling,969,28,60,10,30,2,2,0,Accepted,0,2,969
+[CA Timing] execute shot=2 admitTick=963 tick=965 clock=7614974318631
+[CA History] request=2 decision=Expired ageMs=213.1 queueTicks=2 tick=965
+[CA Regions] part=2 base=26 multiplier=1.10 damage=28 hp=44 rewind=False
+[CA Combat] server shot=2 slot=11 result=Hit ammo=28/60 targetHp=44
+[CA Combat] shot ray origin=(0.00, 1.54, 14.60) target=(0.00, 0.02, 18.45) body=3.65 map=10.44
+[CA Rules/1] 0,14,30,969,advance,0,0,0,0,None|1,11,4,Ready,969,28,60,10,30,2,2,0,Accepted,0,2,969
+[CA Timing] marker shot=3 tick=1041 clock=7614999676371
+[CA Rules/1] 0,15,30,1044,offer,1,4,3,1,Accepted|1,11,4,Cycling,1048,27,60,10,30,3,3,0,Accepted,0,3,1048
+[CA Timing] execute shot=3 admitTick=1041 tick=1044 clock=7615000679902
+[CA History] request=3 decision=Valid ageMs=184.7 queueTicks=3 tick=1044
+[CA Regions] part=2 base=26 multiplier=1.10 damage=28 hp=16 rewind=True
+[CA Combat] server shot=3 slot=11 result=Hit ammo=27/60 targetHp=16
+[CA Combat] shot ray origin=(0.00, 1.54, 14.60) target=(0.00, 0.02, 18.45) body=3.65 map=10.44
+[CA Rules/1] 0,16,30,1048,advance,0,0,0,0,None|1,11,4,Ready,1048,27,60,10,30,3,3,0,Accepted,0,3,1048
+[CA Rules/1] 0,17,30,1108,reload,1,4,1,0,Accepted|1,11,4,Reloading,1205,27,60,10,30,3,3,0,Accepted,1,3,1048
+[CA Rules/1] 0,18,30,1152,select,1,0,5,12,Accepted|1,12,5,Drawing,1157,27,60,10,30,3,3,0,Accepted,1,3,1048
+[CA Rules/1] 0,19,30,1157,advance,0,0,0,0,None|1,12,5,Ready,1157,27,60,10,30,3,3,0,Accepted,1,3,1048
+[CA Rules/1] 0,20,30,1194,select,1,0,6,11,Accepted|1,11,6,Drawing,1201,27,60,10,30,3,3,0,Accepted,1,3,1048
+[CA Rules/1] 0,21,30,1201,advance,0,0,0,0,None|1,11,6,Ready,1201,27,60,10,30,3,3,0,Accepted,1,3,1048
+[CA Rules/1] 0,22,30,1266,reload,1,6,2,0,Accepted|1,11,6,Reloading,1363,27,60,10,30,3,3,0,Accepted,2,3,1048
+[CA Rules/1] 0,23,30,1363,advance,0,0,0,0,None|1,11,6,Ready,1363,30,57,10,30,3,3,0,Accepted,2,3,1048
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Rules/1] 1,3,30,1547,stop,0,0,0,0,None|1,11,0,Inactive,216,30,60,10,30,0,0,0,None,0,0,0

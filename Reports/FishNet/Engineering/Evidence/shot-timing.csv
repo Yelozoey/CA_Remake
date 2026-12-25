@@ -1,0 +1,4 @@
+request,mode,bufferTicks,jitterMs,rttMs,marker,toClientMs,displayBufferMs,inputFrameMs,toAdmissionMs,viewAgeMs,postAdmissionMs,path,age,decision,hp,clip,receipt,at,sent,ack
+1,Adaptive,1.66,1.2,100,1,62.36,61.27,17.12,53.68,194.43,103.08,reliable,194.4,Valid,72,29,250.0,19117,19117,19367
+2,Adaptive,2.01,10.7,100,1,59.18,69.38,16.23,68.35,213.14,66.8,reliable,213.1,Expired,44,28,199.8,23617,23617,23817
+3,Adaptive,1.54,0.5,100,1,62.18,51.94,16.81,53.79,184.72,100.35,reliable,184.7,Valid,16,27,216.4,26233,26250,26450

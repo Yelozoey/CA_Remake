@@ -1,0 +1,27 @@
+[
+  {
+    "hitPartId": 1,
+    "Coefficient": 4.010000228881836,
+    "bioCoefficient": 1.7999999523162842
+  },
+  {
+    "hitPartId": 2,
+    "Coefficient": 1.100000023841858,
+    "bioCoefficient": 1.0000100135803223
+  },
+  {
+    "hitPartId": 3,
+    "Coefficient": 1.25,
+    "bioCoefficient": 1.100000023841858
+  },
+  {
+    "hitPartId": 4,
+    "Coefficient": 0.75,
+    "bioCoefficient": 0.8999999761581421
+  },
+  {
+    "hitPartId": 5,
+    "Coefficient": 1.0499999523162842,
+    "bioCoefficient": 1.0000100135803223
+  }
+]

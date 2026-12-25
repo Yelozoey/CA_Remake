@@ -1,0 +1,10 @@
+[CA Rules/1] 0,1,30,43,spawn,1,0,0,0,None|1,11,0,Drawing,50,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 1,1,30,86,spawn,1,0,0,0,None|1,11,0,Drawing,93,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,2,30,86,advance,0,0,0,0,None|1,11,0,Ready,50,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 1,2,30,93,advance,0,0,0,0,None|1,11,0,Ready,93,30,60,10,30,0,0,0,None,0,0,0
+[CA Rules/1] 0,3,30,132,offer,1,0,1,1,Accepted|1,11,0,Cycling,136,29,60,10,30,1,1,0,Accepted,0,1,136
+[CA Rules/1] 0,4,30,136,advance,0,0,0,0,None|1,11,0,Ready,136,29,60,10,30,1,1,0,Accepted,0,1,136
+[CA Rules/1] 0,5,30,166,offer,1,0,2,1,Accepted|1,11,0,Cycling,170,28,60,10,30,2,2,0,Accepted,0,2,170
+[CA Rules/1] 0,6,30,170,advance,0,0,0,0,None|1,11,0,Ready,170,28,60,10,30,2,2,0,Accepted,0,2,170
+[CA Rules/1] 0,7,30,180,offer,1,0,3,1,Accepted|1,11,0,Cycling,184,27,60,10,30,3,3,0,Accepted,0,3,184
+[CA Rules/1] 1,3,30,182,stop,0,0,0,0,None|1,11,0,Inactive,93,30,60,10,30,0,0,0,None,0,0,0

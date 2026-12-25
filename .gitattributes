@@ -1,0 +1,6 @@
+# Keep the exact source and measurement bytes used by the replay checks.
+* -text
+*.png binary
+*.jpg binary
+*.cs diff=csharp
+

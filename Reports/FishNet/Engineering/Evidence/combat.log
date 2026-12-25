@@ -1,0 +1,39 @@
+actor:
+[CA Lighting] original probes=416 cells=2403 Windows GI weight=0.00
+[CA FishNet] UDP client started address=127.0.0.1:60497
+[CA Character Contact] original map with character AO and contact shadows
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Remote] model=CH_M002 side=1
+[CA Combat] presentation PASS item=403061 action=Fire handBones=38 hudAmmo=29/60
+[CA Combat] presentation PASS item=403061 action=Fire handBones=38 hudAmmo=28/60
+[CA Combat] presentation PASS item=403061 action=Reload handBones=38 hudAmmo=28/60
+[CA Combat] hand pose PASS action=Reload elapsed=0.650
+[CA Combat] reload PASS AK47 ammo=30/58
+[CA Combat] presentation PASS item=105021 action=TakeIn handBones=38 hudAmmo=10/30
+[CA Combat] presentation PASS item=105021 action=Fire handBones=38 hudAmmo=9/30
+[CA Combat] hand pose PASS action=Fire elapsed=0.080
+[CA Combat] presentation PASS item=403061 action=TakeIn handBones=38 hudAmmo=30/58
+[CA FishNet] shooter combat PASS cover hit reload switch AK47=30/58 G17=9/30
+observer:
+[CA FishNet] UDP client started address=127.0.0.1:60497
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA FishNet] target damage PASS health=100→73→53
+server:
+[CA FishNet] server UDP ready address=127.0.0.1:60497 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Combat] covered fixture wall=5.80 target=6.25 yaw=290
+[CA Combat] server shot=1 slot=11 result=Wall ammo=29/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(16.41, 0.02, 11.99) body=6.18 map=5.80
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Combat] server shot=2 slot=11 result=Hit ammo=28/60 targetHp=73
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=1.91 map=5.05
+[CA Regions] part=5 base=20 multiplier=1.05 damage=20 hp=53 rewind=False
+[CA Combat] server shot=3 slot=12 result=Hit ammo=9/30 targetHp=53
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(22.47, 0.02, 11.98) body=1.93 map=5.05
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Round] lobby reset

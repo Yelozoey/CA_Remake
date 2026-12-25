@@ -1,0 +1,19 @@
+PASS first draw and exact boundaries
+PASS bounded input buffer never shortens the interval
+PASS reliable selection invalidates old commands including A-B-A
+PASS reload transfers once and never duplicates
+PASS partial stock, empty and exhausted reserve
+PASS switch interrupts reload and preserves stock
+PASS death and new life cannot inherit old input
+PASS selection cannot advance a pending cooldown
+PASS tick and sequence wrap
+PASS feedback credits, loss and cumulative receipts
+PASS marker lifetime across frame sampling and prediction
+PASS rewind scope, interpolation and 200 ms limit
+PASS stable 30/60/120 Hz display phase and stalled frame recovery
+PASS render monotonicity with delay, loss, repeated and stalled frames
+PASS 100 deterministic matches, ammunition and cadence invariants
+Core PASS tests=15
+Raw: repeatedFrames=1051/1200 maxStepTicks=2.000 meanAgeMs=72.2 peakAdaptiveTargetTicks=3.50 finalTargetTicks=1.75
+Fixed: repeatedFrames=322/1200 maxStepTicks=1.750 meanAgeMs=103.0 peakAdaptiveTargetTicks=3.50 finalTargetTicks=1.75
+Adaptive: repeatedFrames=0/1200 maxStepTicks=0.284 meanAgeMs=147.6 peakAdaptiveTargetTicks=3.50 finalTargetTicks=1.75

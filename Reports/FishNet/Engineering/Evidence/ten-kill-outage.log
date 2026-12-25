@@ -1,0 +1,108 @@
+actor:
+[CA FishNet] UDP client started address=127.0.0.1:51208
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Round] client result role=round-shooter team=0 winner=0 score=10-0
+[CA FishNet] round PASS role=round-shooter returned-to-lobby
+observer:
+[CA FishNet] UDP client started address=127.0.0.1:51208
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA Outage] start seconds=3.0 hp=73 score=0-0 opponentAmmo=29/60
+[CA Outage] PASS recoveredAfterMs=369 inbound=96 outbound=93 predictedTravel=1.601 correction=1.601 residual=0.000 score=1-0 hp=0 ammo=30/60 opponentAmmo=26/60
+[CA Round] client respawn generation=2 hp=100 ammo=30/60
+[CA Round] client respawn generation=3 hp=100 ammo=30/60
+[CA Round] client respawn generation=4 hp=100 ammo=30/60
+[CA Round] client respawn generation=5 hp=100 ammo=30/60
+[CA Round] client respawn generation=6 hp=100 ammo=30/60
+[CA Round] client respawn generation=7 hp=100 ammo=30/60
+[CA Round] client respawn generation=8 hp=100 ammo=30/60
+[CA Round] client respawn generation=9 hp=100 ammo=30/60
+[CA Round] client respawn generation=10 hp=100 ammo=30/60
+[CA Round] client result role=round-target team=1 winner=0 score=10-0
+[CA FishNet] round PASS role=round-target returned-to-lobby
+server:
+[CA FishNet] server UDP ready address=127.0.0.1:51208 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=1 score=1-0 tick=133
+[CA Round] respawn side=1 generation=2 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=433 protectedUntil=583
+[CA Combat] exposed fixture target=1.68 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=2 hp=100 tick=455 protectedUntil=583
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=2 score=2-0 tick=619
+[CA Round] respawn side=1 generation=3 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=919 protectedUntil=1069
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=3 hp=100 tick=941 protectedUntil=1069
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=3 score=3-0 tick=1105
+[CA Round] respawn side=1 generation=4 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=1405 protectedUntil=1555
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=4 hp=100 tick=1427 protectedUntil=1555
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=4 score=4-0 tick=1591
+[CA Round] respawn side=1 generation=5 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=1891 protectedUntil=2041
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=5 hp=100 tick=1913 protectedUntil=2041
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=5 score=5-0 tick=2077
+[CA Round] respawn side=1 generation=6 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=2377 protectedUntil=2527
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=6 hp=100 tick=2399 protectedUntil=2527
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=6 score=6-0 tick=2562
+[CA Round] respawn side=1 generation=7 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=2862 protectedUntil=3012
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=7 hp=100 tick=2884 protectedUntil=3012
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=7 score=7-0 tick=3145
+[CA Round] respawn side=1 generation=8 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=3445 protectedUntil=3595
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=8 hp=100 tick=3466 protectedUntil=3595
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=8 score=8-0 tick=3630
+[CA Round] respawn side=1 generation=9 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=3930 protectedUntil=4080
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=9 hp=100 tick=3951 protectedUntil=4080
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=9 score=9-0 tick=4115
+[CA Round] respawn side=1 generation=10 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=4415 protectedUntil=4565
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Round] spawn protection blocked hit generation=10 hp=100 tick=4437 protectedUntil=4565
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Round] ended reason=score winner=0 score=10-0
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] kill generation=10 score=10-0 tick=4601
+[CA Round] lobby reset

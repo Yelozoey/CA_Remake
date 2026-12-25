@@ -1,0 +1,5 @@
+delayMs,loss,localFire,accepted,localDraw,ackFire,ackDraw,reloadStarts,cancelled,deferred,early,reliable,duplicates,stale
+0,0,33,33,7,0,0,2,1,0,27,6,37,0
+15,1,33,33,7,0,0,2,1,0,27,6,40,0
+40,2,33,33,7,0,0,2,1,2,20,13,39,0
+75,3,33,33,7,0,0,2,1,0,14,19,40,2

@@ -1,0 +1,65 @@
+actor:
+[CA Weak] simulator oneWayMs=0 lossPercent=0.00 layer=socket
+[CA Timing] clock frequency=10000000 poseDelayTicks=2.00 mode=Adaptive
+[CA Weak] socket simulation active oneWayMs=0 lossPercent=0
+[CA FishNet] UDP client started address=127.0.0.1:55054
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Rewind] fired cover tick=96 view=129.27
+[CA Timing] preview shot=1 clock=7620838282514
+[CA Timing] submit shot=1 clock=7620838283397
+[CA Delivery] applied request=1 revision=4 path=reliable serial=1 ammo=29/60
+[CA Rewind] aimed at rendered pose ticks=162/164 blend=33942
+[CA Timing] view target=1 earlier=162 later=164 blend=33942 clock=7620849452895
+[CA Timing] preview shot=2 clock=7620849538130
+[CA Timing] submit shot=2 clock=7620849538241
+[CA Delivery] applied request=2 revision=6 path=reliable serial=2 ammo=28/60
+[CA Timing] preview shot=3 clock=7620854204817
+[CA Timing] submit shot=3 clock=7620854205312
+[CA Delivery] applied request=3 revision=8 path=reliable serial=3 ammo=27/60
+[CA FishNet] rewind shooter PASS static cover moving view and expired view
+observer:
+[CA Weak] simulator oneWayMs=0 lossPercent=0.00 layer=socket
+[CA Timing] clock frequency=10000000 poseDelayTicks=2.00 mode=Adaptive
+[CA Weak] socket simulation active oneWayMs=0 lossPercent=0
+[CA FishNet] UDP client started address=127.0.0.1:55054
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA FishNet] rewind target PASS finalHp=72
+server:
+[CA Weak] simulator oneWayMs=0 lossPercent=0.00 layer=socket
+[CA Timing] clock frequency=10000000 poseDelayTicks=2.00 mode=Adaptive
+[CA Weak] socket simulation active oneWayMs=0 lossPercent=0
+[CA FishNet] server UDP ready address=127.0.0.1:55054 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA Anatomy] PASS model=CH_M003(Clone) capsules=9 boxes=2 poses=3 rays=198 maxError=0.000005m
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA Anatomy] PASS model=CH_M002(Clone) capsules=9 boxes=2 poses=3 rays=198 maxError=0.000005m
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=10 seconds=900 respawnSeconds=10.00 protectionSeconds=5.00
+[CA Combat] covered fixture wall=5.80 target=6.22 yaw=290
+[CA Timing] cover edge blockedYaw=290 clearYaw=288.0 wall=5.80 target=6.22
+[CA Timing] marker shot=1 tick=132 clock=7620838347892
+[CA Rewind] received shot marker sequence=1 tick=132 view=129.27
+[CA Timing] execute shot=1 admitTick=132 tick=135 clock=7620839353966
+[CA History] request=1 decision=Valid ageMs=92.0 queueTicks=3 tick=135
+[CA Rewind] shot=1 rewound=True result=Wall liveWouldHit=False viewAgeMs=92.0 queueTicks=3 targetHp=100 inputTick=96 shooterStep=0.000 eyeLift=0.000 tickAgeMs=91.0 serverTimeKnown=True
+[CA Combat] server shot=1 slot=11 result=Wall ammo=29/60 targetHp=100
+[CA Combat] shot ray origin=(22.47, 1.56, 9.78) target=(16.41, 0.02, 11.99) body=6.18 map=5.80
+[CA Combat] exposed fixture target=1.67 yaw=30 pitch=-11.3
+[CA Timing] marker shot=2 tick=167 clock=7620849754716
+[CA Rewind] received shot marker sequence=2 tick=167 view=163.04
+[CA Timing] execute shot=2 admitTick=167 tick=169 clock=7620850671796
+[CA History] request=2 decision=Valid ageMs=107.1 queueTicks=2 tick=169
+[CA Regions] part=2 base=26 multiplier=1.10 damage=28 hp=72 rewind=True
+[CA Rewind] shot=2 rewound=True result=Hit liveWouldHit=False viewAgeMs=107.1 queueTicks=2 targetHp=72 inputTick=130 shooterStep=0.117 eyeLift=0.175 tickAgeMs=132.1 serverTimeKnown=True
+[CA Combat] server shot=2 slot=11 result=Hit ammo=28/60 targetHp=72
+[CA Combat] shot ray origin=(22.47, 1.04, 9.78) target=(22.16, 0.02, 12.50) body=-1.00 map=6.15
+[CA Timing] marker shot=3 tick=180 clock=7620854333826
+[CA Rewind] received shot marker sequence=3 tick=180 view=163.04
+[CA Timing] execute shot=3 admitTick=180 tick=183 clock=7620855334218
+[CA History] request=3 decision=Expired ageMs=565.0 queueTicks=3 tick=183
+[CA Rewind] shot=3 rewound=False result=Wall liveWouldHit=False viewAgeMs=565.0 queueTicks=3 targetHp=72 inputTick=144 shooterStep=0.000 eyeLift=0.000 tickAgeMs=565.5 serverTimeKnown=True
+[CA Combat] server shot=3 slot=11 result=Wall ammo=27/60 targetHp=72
+[CA Combat] shot ray origin=(22.58, 1.56, 9.74) target=(21.50, 0.35, 13.92) body=-1.00 map=5.81
+[CA Round] ended reason=disconnect winner=1 score=0-0
+[CA Round] lobby reset

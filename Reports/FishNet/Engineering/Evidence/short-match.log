@@ -1,0 +1,30 @@
+actor:
+[CA FishNet] UDP client started address=127.0.0.1:56285
+[CA FishNet] local ready object=0 feet=(22.47, 0.20, 9.78)
+[CA Round] client result role=round-shooter team=0 winner=0 score=2-0
+[CA FishNet] round PASS role=round-shooter returned-to-lobby
+observer:
+[CA FishNet] UDP client started address=127.0.0.1:56285
+[CA FishNet] local ready object=1 feet=(-16.57, 0.20, -8.36)
+[CA Round] client result role=round-target team=1 winner=0 score=2-0
+[CA FishNet] round PASS role=round-target returned-to-lobby
+server:
+[CA FishNet] server UDP ready address=127.0.0.1:56285 tickRate=30 frameCap=120
+[CA Protocol] accepted peer=0 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=0 slot=0 position=(22.47, 0.20, 9.78) count=1
+[CA Protocol] accepted peer=1 revision=3 server=3 hz=30
+[CA FishNet] server spawn client=1 slot=1 position=(-16.57, 0.20, -8.36) count=2
+[CA Round] started kills=2 seconds=900 respawnSeconds=1.00 protectionSeconds=0.25
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] respawn side=1 generation=2 hp=100 at=(-16.57, 0.20, -8.36) ammo=30/60 tick=141 protectedUntil=149
+[CA Combat] exposed fixture target=1.67 yaw=0 pitch=-11.3
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=73 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=46 rewind=False
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=19 rewind=False
+[CA Round] ended reason=score winner=0 score=2-0
+[CA Regions] part=5 base=26 multiplier=1.05 damage=27 hp=0 rewind=False
+[CA Round] lobby reset

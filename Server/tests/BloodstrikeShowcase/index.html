@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>血战回廊 · Unity 联机战斗开发</title>
+<style>__CSS__</style>
+</head>
+<body>
+<header class="mast">
+ <div class="wrap bar">
+  <a href="#demo" class="brand">
+   <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" d="M3 34V6l13 6v17L3 35m34-1V6l-13 6v17l13 6M3 6h34M3 35h34"/><path d="M12 20h16M20 16v8" stroke="currentColor" stroke-width="1.7"/></svg>
+   <h1>血战回廊</h1><span>Unity 联机战斗开发</span>
+  </a>
+  <nav><a href="#demo">实机演示</a><a href="#metrics">测试数据</a><a href="#source">核心代码</a></nav>
+  <span class="platform">Windows · 本地双端</span>
+ </div>
+</header>
+<main class="wrap">
+ <section id="demo" aria-label="视频演示">
+  <div class="tools">
+   <div class="segmented" aria-label="选择演示">
+    <button data-film="0" aria-pressed="true">三项技术 <span>43 s</span></button>
+    <button data-film="1" aria-pressed="false">网络对照 <span>77 s</span></button>
+   </div>
+   <p id="env">独立服务端 + 两个客户端</p>
+  </div>
+  <div class="viewer">
+   <div class="screen">
+    <div class="film" id="film">
+     <video id="video" playsinline muted preload="auto" aria-label="血战回廊本机双端实录"></video>
+     <button id="cover" class="cover" aria-label="播放演示"><svg viewBox="0 0 24 24"><path d="M8 4L21 12 8 20Z"/></svg><b>播放实录</b></button>
+    </div>
+    <div class="controls">
+     <button id="play" aria-label="播放" title="播放或暂停 · 空格"><svg viewBox="0 0 24 24"><path id="playIcon" d="M6 4L20 12 6 20Z"/></svg></button>
+     <span id="elapsed">00:00</span><input type="range" min="0" max="43" step=".01" value="0" aria-label="视频时间" id="seek"><span id="duration">00:43</span>
+     <label class="speed"><select id="speed" aria-label="播放倍速"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option></select></label>
+     <button id="full" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 9V4H9M15 4H21V9M21 15V20H15M9 20H3V15"/></svg></button>
+    </div>
+    <div id="chapters" class="chapters" aria-label="跳转章节"></div>
+   </div>
+   <aside class="inspector" aria-label="当前画面说明">
+     <div class="chapter"><span id="chapterNo">01</span><span id="chapterName"></span><time id="stamp">00:00.0</time></div>
+     <div id="focus"></div>
+     <div class="inspector-foot">
+      <button id="slower">慢放这一段 <span>0.5×</span></button>
+      <button id="inspect">看测试数据 <span>↓</span></button>
+     </div>
+   </aside>
+  </div>
+ </section>
+ <section class="lower" id="metrics">
+  <div class="section-nav">
+   <h2>测试数据</h2>
+   <div id="tabs" class="tabs" aria-label="选择技术方向">
+    <button data-topic="0">客户端底层</button><button data-topic="1">实时联网</button><button data-topic="2">战斗系统</button>
+   </div>
+  </div>
+  <div id="evidence"></div>
+ </section>
+ <section class="lower" id="source">
+  <div class="section-nav codeHeading"><h2>核心代码</h2>
+    <div class="labLink"><span class="quiet">解压后用 .NET 9 SDK 执行 <kbd>dotnet run -c Release</kbd></span>
+    <a id="labFile" download="RulesLab.zip" href="data:application/zip;base64,__LAB__" title="源代码、规则测试、插值时钟与实录回放。无需 Unity。">下载 C# 规则实验　__LABSIZE__ KiB ↓</a></div>
+  </div>
+  <div class="source-grid">
+   <div id="sources" aria-label="选择代码片段"></div>
+   <div class="source-panel">
+    <div class="source-path"><span id="sourcePath"></span><span>C#</span></div>
+    <p id="why"></p><pre tabindex="0" aria-label="源码"><code id="code"></code></pre>
+   </div>
+  </div>
+ </section>
+</main>
+<footer class="wrap">
+ <p>Unity 6 · C# · FishNet 4.7.4 · Tugboat / UDP</p>
+ <p>单图团竞 · 本机模拟网络 · <span id="stampHash"></span></p>
+</footer>
+<script id="metricsData" type="application/json">__DATA__</script>
+<script id="sourceData" type="application/json">__SOURCES__</script>
+<script id="mainMovie" type="application/octet-stream">__MAIN__</script>
+<script id="longMovie" type="application/octet-stream">__LONG__</script>
+<script>__JS__</script>
+</body></html>
